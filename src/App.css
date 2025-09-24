@@ -1,0 +1,12 @@
+#root {
+  max-width: 1280px;
+}
+
+.tile {
+  height: calc(100% - 40px);
+  background-color: lightpink;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
